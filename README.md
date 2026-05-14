@@ -319,11 +319,9 @@ BFS is preferred when:
 
 # 🖼️ Screenshots
 
-<img width="1721" height="952" alt="image" src="https://github.com/user-attachments/assets/df5b7a16-d95f-4b1f-b3b0-d5e96d1be218" />
-<img width="962" height="146" alt="image" src="https://github.com/user-attachments/assets/60efbedc-2804-424d-97bb-456d114cec14" />
-<img width="411" height="132" alt="image" src="https://github.com/user-attachments/assets/6e17390b-cdb0-4837-8e17-d24ce48e206f" />
-
-
+<img width="1440" height="900" alt="Снимок экрана 2026-05-14 в 22 33 24" src="https://github.com/user-attachments/assets/b0971ed3-56f9-446f-b2e2-3e1b56462f8c" />
+<img width="1440" height="900" alt="Снимок экрана 2026-05-14 в 22 33 21" src="https://github.com/user-attachments/assets/33518f0a-e9db-40d8-b913-b2356f7ab423" />
+<img width="1440" height="900" alt="Снимок экрана 2026-05-14 в 22 33 10" src="https://github.com/user-attachments/assets/b1f1d096-6655-41b4-a876-b8fe64d4dafc" />
 
 
 ### Include:
